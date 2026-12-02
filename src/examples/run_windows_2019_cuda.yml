@@ -1,5 +1,6 @@
 description: |
-  This is an example of running a simple job on the Windows Server 2019 cuda (GPU) executor
+  Deprecated: CircleCI no longer runs the Windows Server 2019 cuda (GPU) image, so this
+  executor's jobs are rejected. Use server-2022-cuda or server-2025-cuda instead.
 usage:
   version: 2.1
   orbs:

@@ -1,6 +1,7 @@
 description: >
-  An executor with an Nvidia GPU which includes a pre-installed CUDA runtime
-  and the cuDNN library.
+  Deprecated: CircleCI no longer runs the windows-server-2019-cuda image on
+  the Windows GPU resource class, so jobs using this executor are rejected.
+  Use server-2022-cuda or server-2025-cuda instead.
 
 parameters:
   shell:
